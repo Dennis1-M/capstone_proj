@@ -28,8 +28,7 @@
             <div class="left-header">
                 <div class="h-shape" aria-hidden="true"></div>
                 <div class="image" aria-hidden="false">
-                    <!-- Use a relative path (images/intro.jpg) in production -->
-                    <img src="images\intro.jpg" alt="Portrait of Marlik" />
+                    <img src="images/intro.jpg" alt="Portrait of Marlik" />
                 </div>
             </div>
 
@@ -50,7 +49,7 @@
                 <!-- CV DOWNLOAD BUTTONS -->
                 <div class="btn-con" role="group" aria-label="CV downloads">
                     <div class="cv-btn-container">
-                        <a href="docs\EnglishResume.docx"
+                        <a href="docs/EnglishResume.docx"
                            target="_blank" rel="noopener noreferrer" class="main-btn" title="Download English CV">
                             <span class="btn-text">English CV</span>
                             <span class="btn-icon" aria-hidden="true"><i class="fas fa-download"></i></span>
@@ -58,7 +57,7 @@
                     </div>
 
                     <div class="cv-btn-container">
-                        <a href="docs\KiswahiliResume.docx"
+                        <a href="docs/KiswahiliResume.docx"
                            target="_blank" rel="noopener noreferrer" class="main-btn" title="Download Kiswahili CV">
                             <span class="btn-text">Kiswahili CV</span>
                             <span class="btn-icon" aria-hidden="true"><i class="fas fa-download"></i></span>
@@ -66,7 +65,7 @@
                     </div>
 
                     <div class="cv-btn-container">
-                        <a href="docs\KikambaResume.docx"
+                        <a href="docs/KikambaResume.docx"
                            target="_blank" rel="noopener noreferrer" class="main-btn" title="Download Native CV">
                             <span class="btn-text">Native CV</span>
                             <span class="btn-icon" aria-hidden="true"><i class="fas fa-download"></i></span>
@@ -210,73 +209,64 @@
                 Here are some of my work presentations, projects and documents.
             </p>
 
-            <div class="portfolios">
+            <!-- DOCUMENTS -->
+            <div class="portfolio-documents">
+                <h3 class="portfolio-subtitle">Documents</h3>
+                <div class="portfolio-items">
+                    <div class="portfolio-item">
+                        <div class="image"><img src="images/AUTOBIOGRAPHY.jpg" alt="Autobiography cover"></div>
+                        <div class="hover-items">
+                            <h3>AUTOBIOGRAPHY</h3>
+                            <div class="icons">
+                                <a href="docs/MyAutobiography.docx" class="icon" target="_blank" rel="noopener noreferrer" title="View Autobiography">
+                                    <i class="fas fa-file-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
 
-                <!-- Example document item -->
-                <div class="portfolio-item">
-                    <div class="image"><img src="images\AUTOBIOGRAPHY.jpg" alt="Autobiography cover"></div>
-
-                    <div class="hover-items">
-                        <h3>AUTOBIOGRAPHY</h3>
-                        <div class="icons">
-                            <a href="docs\MyAutobiography.docx"
-                               class="icon" target="_blank" rel="noopener noreferrer" title="View Autobiography">
-                                <i class="fas fa-file-alt" aria-hidden="true"></i>
-                            </a>
+                    <div class="portfolio-item">
+                        <div class="image"><img src="images/Autobiography_cover_doc.jpeg" alt="PPT autobiography"></div>
+                        <div class="hover-items">
+                            <h3>PPT ABOUT MY AUTOBIOGRAPHY</h3>
+                            <div class="icons">
+                                <a href="docs/MyAutobiographical_ppt.pdf" class="icon" target="_blank" rel="noopener noreferrer" title="View PPT">
+                                    <i class="fas fa-file-powerpoint"></i>
+                                </a>
+                            </div>
                         </div>
                     </div>
                 </div>
+            </div>
 
-                <!-- Example PPT item -->
-                <div class="portfolio-item">
-                    <div class="image"><img src="images\Autobiography cover doc.jpeg" alt="PPT autobiography"></div>
+            <!-- PRESENTATION VIDEOS -->
+            <div class="portfolio-videos">
+                <h3 class="portfolio-subtitle">Presentation Videos</h3>
+                <div class="portfolio-items">
+                    <div class="portfolio-item">
+                        <div class="image"><img src="images/video-thumbnail.jpg" alt="Project Video"></div>
+                        <div class="hover-items">
+                            <h3>Project Presentation</h3>
+                            <div class="icons">
+                                <a class="icon video-trigger" data-video="https://www.youtube.com/watch?v=VIDEO_ID" role="button" aria-label="Open project video">
+                                    <i class="fas fa-play"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
 
-                    <div class="hover-items">
-                        <h3>PPT ABOUT MY AUTOBIOGRAPHY</h3>
-                        <div class="icons">
-                            <a href="docs\MyAutobiographical ppt.pdf"
-                               class="icon" target="_blank" rel="noopener noreferrer" title="View PPT">
-                                <i class="fas fa-file-powerpoint" aria-hidden="true"></i>
-                            </a>
+                    <div class="portfolio-item">
+                        <div class="image"><img src="images/demo-video-thumb.jpg" alt="Demo Video"></div>
+                        <div class="hover-items">
+                            <h3>Demo Video</h3>
+                            <div class="icons">
+                                <a class="icon video-trigger" data-video="videos/demo-video.mp4" role="button" aria-label="Open demo video">
+                                    <i class="fas fa-video"></i>
+                                </a>
+                            </div>
                         </div>
                     </div>
                 </div>
-
-                <!-- Video placeholder (YouTube) -->
-                <div class="portfolio-item">
-                    <div class="image"><img src="images/video-thumbnail.jpg" alt="Video preview"></div>
-
-                    <div class="hover-items">
-                        <h3>PROJECT VIDEO PRESENTATION</h3>
-                        <div class="icons">
-
-                            <!-- Use a YouTube embed URL or a direct mp4 path -->
-                            <!-- Example YouTube embed: https://www.youtube.com/watch?v=VIDEO_ID -->
-                             
-                            <a class="icon video-trigger" data-video="https://www.youtube.com/watch?v=VIDEO_ID" role="button" aria-label="Open project video">
-                                <i class="fas fa-play" aria-hidden="true"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Video placeholder (local MP4) -->
-                <div class="portfolio-item">
-                    <div class="image">
-                        <!-- thumbnail for local video -->
-                        <img src="images/demo-video-thumb.jpg" alt="Demo video preview">
-                    </div>
-
-                    <div class="hover-items">
-                        <h3>DEMO VIDEO</h3>
-                        <div class="icons">
-                            <a class="icon video-trigger" data-video="videos/demo-video.mp4" role="button" aria-label="Open demo video">
-                                <i class="fas fa-video" aria-hidden="true"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
             </div>
         </section>
 
@@ -284,73 +274,58 @@
         <section class="container contact" id="contact" role="region" aria-label="Contact">
             <div class="contact-container">
                 <div class="main-title">
-                    <h2>Contact <span> Me </span><span class="bg-text">Contact</span></h2>
+                    <h2>Contact <span>Me</span><span class="bg-text">Contact</span></h2>
                 </div>
 
                 <div class="contact-content-con">
                     <div class="left-contact">
                         <h4>Contact me here</h4>
-                        <div class="contact-info" aria-hidden="false">
+                        <div class="contact-info">
                             <div class="contact-item">
-                                <div class="icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i><span>Location</span></div>
+                                <div class="icon"><i class="fas fa-map-marker-alt"></i><span>Location</span></div>
                                 <p>NYERI, KENYA</p>
                             </div>
 
                             <div class="contact-item">
-                                <div class="icon"><i class="fas fa-envelope" aria-hidden="true"></i><span>Email</span></div>
+                                <div class="icon"><i class="fas fa-envelope"></i><span>Email</span></div>
                                 <p>marlik738@gmail.com</p>
                             </div>
 
                             <div class="contact-item">
-                                <div class="icon"><i class="fas fa-user-graduate" aria-hidden="true"></i><span>Education</span></div>
+                                <div class="icon"><i class="fas fa-user-graduate"></i><span>Education</span></div>
                                 <p>Dedan Kimathi University of Technology</p>
                             </div>
 
                             <div class="contact-item">
-                                <div class="icon"><i class="fas fa-phone" aria-hidden="true"></i><span>Mobile</span></div>
+                                <div class="icon"><i class="fas fa-phone"></i><span>Mobile</span></div>
                                 <p>+254113659816</p>
                             </div>
 
                             <div class="contact-item">
-                                <div class="icon"><i class="fas fa-language" aria-hidden="true"></i><span>Languages</span></div>
+                                <div class="icon"><i class="fas fa-language"></i><span>Languages</span></div>
                                 <p>English, Kiswahili, Kikamba, Kimeru, Kikuyu</p>
                             </div>
                         </div>
 
                         <!-- SOCIAL ICONS -->
                         <div class="contact-icons" aria-label="Social links">
-                            <a href="https://youtube.com/@shadrackkitheka575" target="_blank" rel="noopener noreferrer" title="YouTube" aria-label="YouTube">
-                                <i class="fab fa-youtube" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://www.facebook.com/profile.php?id=100072629979360" target="_blank" rel="noopener noreferrer" title="Facebook" aria-label="Facebook">
-                                <i class="fab fa-facebook-f" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://x.com/KijanayaDisiyai" target="_blank" rel="noopener noreferrer" title="X / Twitter" aria-label="X">
-                                <i class="fab fa-twitter" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://wa.me/qr/RC6NPJRWCCPQO1" target="_blank" rel="noopener noreferrer" title="WhatsApp" aria-label="WhatsApp">
-                                <i class="fab fa-whatsapp" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://www.instagram.com/shadrack.kitheka" target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="Instagram">
-                                <i class="fab fa-instagram" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://www.linkedin.com/in/shadrack-kitheka-440163296" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
-                                <i class="fab fa-linkedin" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://www.tiktok.com/@shaddy2549" target="_blank" rel="noopener noreferrer" title="TikTok" aria-label="TikTok">
-                                <i class="fab fa-tiktok" aria-hidden="true"></i>
-                            </a>
+                            <a href="https://youtube.com/@shadrackkitheka575" target="_blank" rel="noopener noreferrer" title="YouTube"><i class="fab fa-youtube"></i></a>
+                            <a href="https://www.facebook.com/profile.php?id=100072629979360" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://x.com/KijanayaDisiyai" target="_blank" rel="noopener noreferrer" title="X / Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="https://wa.me/qr/RC6NPJRWCCPQO1" target="_blank" rel="noopener noreferrer" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                            <a href="https://www.instagram.com/shadrack.kitheka" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.linkedin.com/in/shadrack-kitheka-440163296" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://www.tiktok.com/@shaddy2549" target="_blank" rel="noopener noreferrer" title="TikTok"><i class="fab fa-tiktok"></i></a>
                         </div>
                     </div>
 
-                    <!-- Placeholder for contact form or embed (optional) -->
                     <div class="right-contact" aria-hidden="true"></div>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- VIDEO MODAL (bottom of body) -->
+    <!-- VIDEO MODAL -->
     <div id="videoModal" class="video-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Video player">
         <div class="video-modal-content" role="document">
             <button id="closeVideo" class="video-close" aria-label="Close video">&times;</button>
@@ -360,13 +335,13 @@
 
     <!-- CONTROLS -->
     <div class="controls" role="navigation" aria-label="Sections">
-        <button class="control active-btn" data-id="home" title="Home" aria-label="Home"><i class="fas fa-home" aria-hidden="true"></i></button>
-        <button class="control" data-id="about" title="About" aria-label="About"><i class="fas fa-user" aria-hidden="true"></i></button>
-        <button class="control" data-id="portfolio" title="Portfolio" aria-label="Portfolio"><i class="fas fa-briefcase" aria-hidden="true"></i></button>
-        <button class="control" data-id="contact" title="Contact" aria-label="Contact"><i class="fas fa-envelope-open" aria-hidden="true"></i></button>
+        <button class="control active-btn" data-id="home" title="Home" aria-label="Home"><i class="fas fa-home"></i></button>
+        <button class="control" data-id="about" title="About" aria-label="About"><i class="fas fa-user"></i></button>
+        <button class="control" data-id="portfolio" title="Portfolio" aria-label="Portfolio"><i class="fas fa-briefcase"></i></button>
+        <button class="control" data-id="contact" title="Contact" aria-label="Contact"><i class="fas fa-envelope-open"></i></button>
     </div>
 
-    <button class="theme-btn" aria-label="Toggle theme" title="Toggle theme"><i class="fas fa-adjust" aria-hidden="true"></i></button>
+    <button class="theme-btn" aria-label="Toggle theme" title="Toggle theme"><i class="fas fa-adjust"></i></button>
 
     <!-- Script -->
     <script src="cap.js" defer></script>
